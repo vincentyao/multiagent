@@ -1,0 +1,16 @@
+openai
+# 强制锁定 LangChain 0.2.x 系列，避开 0.3.0 的破坏性更新
+langchain<0.3.0
+langchain-community<0.3.0
+langchain-core<0.3.0
+langchain-openai<0.3.0
+langchain-text-splitters<0.3.0
+langgraph<0.3.0
+# 兼容新版 HuggingFace
+langchain-huggingface<0.3.0
+
+chromadb==0.4.24
+numpy<2.0.0,>=1.26.0
+# 允许 Pydantic V2 (LangChain 0.2.x 有兼容层)
+pydantic>=2.0.0
+sentence-transformers
